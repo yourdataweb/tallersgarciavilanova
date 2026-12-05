@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Ronda d'Europa, 21-23 · Vilanova i la Geltrú",
     "title": "TALLERS GARCIA VILANOVA, concessionari a Vilanova",
-    "subtitle": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "subtitle": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Trucar al taller",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Concessionari a Vilanova i la Geltrú",
@@ -31,7 +31,7 @@
   "about": {
     "eyebrow": "La botiga",
     "title": "Concessionari de barri, amb tracte directe",
-    "lead": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, a Vilanova i la Geltrú.",
+    "lead": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, , a Vilanova i la Geltrú.",
     "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
     "body2": "Els clients en destaquen el tracte i la claredat. TALLERS GARCIA VILANOVA treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
     "fact1Label": "On som",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Concessionari a Ronda d'Europa, 21-23, Vilanova i la Geltrú.",
+    "tagline": "Concessionari a Ronda d'Europa, 21-23, , Vilanova i la Geltrú.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "TALLERS GARCIA VILANOVA · TALLERS GARCIA VILANOVA, concessionari a Vilanova · Vilanova i la Geltrú",
-    "description": "Concessionari a Ronda d'Europa, 21-23, Vilanova i la Geltrú. TALLERS GARCIA VILANOVA, amb atenció directa i telèfon de contacte.",
+    "description": "Concessionari a Ronda d'Europa, 21-23, , Vilanova i la Geltrú. TALLERS GARCIA VILANOVA, amb atenció directa i telèfon de contacte.",
     "ogAlt": "TALLERS GARCIA VILANOVA, concessionari a Vilanova i la Geltrú"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

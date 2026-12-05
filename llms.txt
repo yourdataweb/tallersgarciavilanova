@@ -1,10 +1,10 @@
 # TALLERS GARCIA VILANOVA
 
-> Concessionari a Ronda d'Europa, 21-23, Vilanova i la Geltrú. TALLERS GARCIA VILANOVA, amb atenció directa i telèfon de contacte.
+> Concessionari a Ronda d'Europa, 21-23, , Vilanova i la Geltrú. TALLERS GARCIA VILANOVA, amb atenció directa i telèfon de contacte.
 
 Concessionari · Vilanova i la Geltrú.
 
-TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, a Vilanova i la Geltrú.
+TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://tallersgarciavilanova.vilanovailageltru.info/) — default
-- [Español](https://tallersgarciavilanova.vilanovailageltru.info/es/)
-- [English](https://tallersgarciavilanova.vilanovailageltru.info/en/)
+- [Català](https://tallers-garcia-vilanova.vilanovailageltru.info/) — default
+- [Español](https://tallers-garcia-vilanova.vilanovailageltru.info/es/)
+- [English](https://tallers-garcia-vilanova.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://tallersgarciavilanova.vilanovailageltru.info
-- Sitemap: https://tallersgarciavilanova.vilanovailageltru.info/sitemap.xml
+- Home: https://tallers-garcia-vilanova.vilanovailageltru.info
+- Sitemap: https://tallers-garcia-vilanova.vilanovailageltru.info/sitemap.xml

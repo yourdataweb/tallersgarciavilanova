@@ -80,7 +80,11 @@ for (const alt of ["src/place.json", "src/data.json"]) {
   } catch (e) { /* a malformed alt file must not break the card */ }
 }
 const DOMAIN = data.siteDomain || "vilanovailageltru.info";
-const SLUG = data.slug;
+/* The address printed under the QR. `codeNameReadable` is the dashed, human
+   spelling the site is served from; `slug` is the alphanumeric identity used by
+   the repo, the workflow and the registry. A card must print the former, or the
+   QR points at a host that does not answer. */
+const SLUG = data.codeNameReadable || data.slug;
 let URL = `https://${SLUG}.${DOMAIN}/`;
 /* The business name is not printed: it is already legible in the site render above
    the band, and repeating it pushed the URL down for no gain. */
@@ -158,17 +162,17 @@ const SCAN = {
 };
 
 /* The price the card states without the offer: the yearly figure, which does not
-   expire and does not need a deadline. The monthly restatement lives in the same
-   clause so the two cannot be read as separate fees. */
+   expire and does not need a deadline. The monthly restatement is retired and must
+   not come back on any surface. */
 const PRICE_LABEL = {
   ca: "Preu",
   es: "Precio",
   en: "Price",
 };
 const PRICE = {
-  ca: "120 € l'any + IVA = 10 € al mes",
-  es: "120 € al año + IVA = 10 € al mes",
-  en: "€120 a year + VAT = €10 a month",
+  ca: "120 € l'any + IVA",
+  es: "120 € al año + IVA",
+  en: "€120 a year + VAT",
 };
 
 function loadOffer(lang) {

@@ -1,15 +1,15 @@
 # TALLERS GARCIA VILANOVA — website
 
-Static site for **TALLERS GARCIA VILANOVA**, taller at Ronda d'Europa, 21-23, Vilanova i la Geltrú.
+Static site for **TALLERS GARCIA VILANOVA**, a workshop at Ronda d'Europa, 21-23, Vilanova i la Geltrú.
 
 Three languages, server-rendered HTML per locale, plain CSS and one small
 progressive-enhancement script. No framework, no runtime dependencies.
 
 ## Live site
 
-- **Catalan (default):** <https://tallersgarciavilanova.vilanovailageltru.info/>
-- **Spanish:** <https://tallersgarciavilanova.vilanovailageltru.info/es/>
-- **English:** <https://tallersgarciavilanova.vilanovailageltru.info/en/>
+- **Catalan (default):** <https://tallers-garcia-vilanova.vilanovailageltru.info/>
+- **Spanish:** <https://tallers-garcia-vilanova.vilanovailageltru.info/es/>
+- **English:** <https://tallers-garcia-vilanova.vilanovailageltru.info/en/>
 
 ## Page structure
 
@@ -63,7 +63,7 @@ run `node scripts/build.mjs`, commit the regenerated HTML. Do not hand-edit the 
 
 Pushing to `main` runs `.github/workflows/deploy-aws.yml`: it builds the site, authenticates
 to AWS with OIDC (no stored keys) and uploads to
-`s3://dr-static-websites/vilanovailageltru.info/tallersgarciavilanova/`. The subdomain is served from the
+`s3://dr-static-websites/vilanovailageltru.info/tallers-garcia-vilanova/`. The subdomain is served from the
 bucket's CDN, so a deploy is live within a few minutes.
 
 ## Technical notes

@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Concessionari · Vilanova i la Geltrú",
+  "brand_sub": "Car dealer · Vilanova i la Geltrú",
   "nav": {
     "s1": "The workshop",
     "s2": "What we do",
@@ -17,68 +17,68 @@
   },
   "hero": {
     "eyebrow": "Ronda d'Europa, 21-23 · Vilanova i la Geltrú",
-    "title": "TALLERS GARCIA VILANOVA, concessionari a Vilanova",
-    "subtitle": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "title": "TALLERS GARCIA VILANOVA, car dealer in Vilanova",
+    "subtitle": "TALLERS GARCIA VILANOVA is a car dealer at Ronda d'Europa, 21-23, , in Vilanova i la Geltrú. Direct service, no middlemen.",
     "ctaPrimary": "Call the workshop",
     "ctaSecondary": "Get directions",
-    "fact1": "Concessionari a Vilanova i la Geltrú",
-    "fact2": "Atenció directa",
-    "fact3": "Telèfon de contacte",
+    "fact1": "Car dealer in Vilanova i la Geltrú",
+    "fact2": "Direct service",
+    "fact3": "Contact phone",
     "viewOnGoogle": "See the Google listing",
-    "photoAlt": "Interior de concessionari TALLERS GARCIA VILANOVA",
+    "photoAlt": "Inside TALLERS GARCIA VILANOVA",
     "photoCredit": "Photo"
   },
   "about": {
     "eyebrow": "The shop",
-    "title": "Concessionari de barri, amb tracte directe",
-    "lead": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, a Vilanova i la Geltrú.",
-    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-    "body2": "Els clients en destaquen el tracte i la claredat. TALLERS GARCIA VILANOVA treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-    "fact1Label": "On som",
+    "title": "A neighbourhood car dealer, with direct service",
+    "lead": "TALLERS GARCIA VILANOVA is a car dealer at Ronda d'Europa, 21-23, , in Vilanova i la Geltrú.",
+    "body1": "What is done here is done with the person who needs it in front of you: we listen to what is needed, say what can be done and work at the pace each case requires.",
+    "body2": "Customers single out the service and the clarity. TALLERS GARCIA VILANOVA works in Vilanova i la Geltrú and across the Garraf region.",
+    "fact1Label": "Where we are",
     "fact1Value": "Ronda d'Europa",
-    "fact2Label": "Servei",
-    "fact2Value": "A Vilanova i la comarca",
-    "fact3Label": "Contacte",
-    "fact3Value": "Directe",
-    "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ",
+    "fact2Label": "Service",
+    "fact2Value": "In Vilanova and the region",
+    "fact3Label": "Contact",
+    "fact3Value": "Direct",
+    "fact4Label": "Work",
+    "fact4Value": "With a quote upfront",
     "illustrationAlt": "Illustration of a delivery van with crates"
   },
   "features": {
     "eyebrow": "What we do",
-    "title": "Què s'hi fa",
-    "lead": "Aquests són els serveis habituals. Si el que necessites no hi és, pregunta-ho.",
+    "title": "What we do",
+    "lead": "These are the usual services. If what you need is not here, just ask.",
     "items": {
       "p1": {
-        "title": "Atenció al client",
-        "text": "Tracte directe amb qui fa la feina, sense intermediaris."
+        "title": "Customer service",
+        "text": "Dealing directly with the person doing the work, no middlemen."
       },
       "p2": {
-        "title": "Servei a Vilanova",
-        "text": "Treball a la ciutat i a la comarca del Garraf."
+        "title": "Serving Vilanova",
+        "text": "Working in the town and across the Garraf region."
       },
       "p3": {
-        "title": "Pressupost clar",
-        "text": "Es diu què es farà i quant costarà abans de començar."
+        "title": "A clear quote",
+        "text": "You are told what will be done and what it will cost before we start."
       },
       "p4": {
-        "title": "Feina acabada",
-        "text": "Es repassa el resultat amb el client abans de donar-ho per tancat."
+        "title": "Finished work",
+        "text": "The result is reviewed with the customer before it is called done."
       },
       "p5": {
-        "title": "Disponibilitat",
-        "text": "Es pot trucar per consultar disponibilitat o resoldre un dubte."
+        "title": "Availability",
+        "text": "You can call to check availability or settle a question."
       },
       "p6": {
-        "title": "Seguiment",
-        "text": "Si cal tornar-hi, es fa sense complicacions."
+        "title": "Follow-up",
+        "text": "If it needs another visit, that is arranged without fuss."
       }
     }
   },
   "menu": {
     "eyebrow": "How we work",
     "title": "Four steps, no surprises",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "lead": "Call, explain what is needed and agree when it happens.",
     "note": "If it is urgent, say so when you call: it can be prioritised.",
     "items": {
       "s1": {
@@ -101,13 +101,13 @@
   },
   "aside": {
     "eyebrow": "Why us",
-    "title": "El criteri és el servei",
-    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
-    "note": "Si tens un dubte, truca abans de venir: es pot resoldre per telèfon en menys temps.",
-    "chip1": "Atenció directa",
-    "chip2": "Pressupost clar",
-    "chip3": "Feina acabada",
-    "chip4": "Seguiment"
+    "title": "Judgement is the service",
+    "text": "The difference between service and good service is judgement: knowing what suits each case and saying it plainly, without selling more than is needed.",
+    "note": "If you have a question, call before coming in: it can often be sorted out over the phone in less time.",
+    "chip1": "Direct service",
+    "chip2": "Clear quote",
+    "chip3": "Finished work",
+    "chip4": "Follow-up"
   },
   "reviews": {
     "eyebrow": "Reviews",
@@ -154,7 +154,7 @@
     "whatsappCta": "Message on WhatsApp"
   },
   "footer": {
-    "tagline": "Concessionari a Ronda d'Europa, 21-23, Vilanova i la Geltrú.",
+    "tagline": "Car dealer at Ronda d'Europa, 21-23, , Vilanova i la Geltrú.",
     "navTitle": "Sections",
     "contactTitle": "Contact",
     "legalTitle": "Information",
@@ -162,14 +162,13 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "TALLERS GARCIA VILANOVA · TALLERS GARCIA VILANOVA, concessionari a Vilanova · Vilanova i la Geltrú",
-    "description": "Concessionari a Ronda d'Europa, 21-23, Vilanova i la Geltrú. TALLERS GARCIA VILANOVA, amb atenció directa i telèfon de contacte.",
-    "ogAlt": "TALLERS GARCIA VILANOVA, concessionari a Vilanova i la Geltrú"
+    "title": "TALLERS GARCIA VILANOVA · TALLERS GARCIA VILANOVA, car dealer in Vilanova · Vilanova i la Geltrú",
+    "description": "Car dealer at Ronda d'Europa, 21-23, , Vilanova i la Geltrú. TALLERS GARCIA VILANOVA, with direct service and a contact phone.",
+    "ogAlt": "TALLERS GARCIA VILANOVA, car dealer in Vilanova i la Geltrú"
   },
   "brand": {
-    "sub": "Concessionari · Vilanova i la Geltrú"
+    "sub": "Car dealer · Vilanova i la Geltrú"
   },
-  "noun": "car dealer",
   "cookies": {
     "policy": "Cookies",
     "accept": "Accept",
@@ -189,7 +188,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -207,6 +206,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

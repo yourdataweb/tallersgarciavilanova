@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tallersgarciavilanova.vilanovailageltru.info/sitemap.xml
+Sitemap: https://tallers-garcia-vilanova.vilanovailageltru.info/sitemap.xml
