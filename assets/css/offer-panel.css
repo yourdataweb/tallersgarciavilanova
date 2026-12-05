@@ -1,0 +1,405 @@
+/* ==========================================================================
+   Offer panel — the conversion surface for a site that is live but unbought.
+   Repo: yourdataweb/site-components
+   Vendored into each site at assets/css/offer-panel.css and pinned by
+   src/components.lock.
+
+   Two surfaces, one component:
+   1. A floating card with NO backdrop. The site stays clickable and scrollable
+      behind it, so the offer never reads as a paywall.
+   2. A sticky top bar, shown once the card is closed. Same facts, no cover.
+
+   Colour strategy:
+   - The card uses the site's own ink tokens; only the CTA is filled.
+   - The bar is a lighter teal than the dark hero it sits over, with a gold rule
+     underneath, so it reads as its own surface. On afys that band measured
+     8.11:1 for white text.
+   - Every interactive rule is scoped under .om / .obar with explicit colours in
+     every state. A site's bare `a { color }` otherwise repaints button text and
+     drops the CTA to ~3:1.
+   ========================================================================== */
+
+:root { --offer-bar-h: 0px; }
+
+/* ------------------------------------------------------------------ modal
+   The container ignores pointer events, so scroll and clicks reach the page.
+   Only the card itself takes input. No backdrop by design. */
+.om {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  pointer-events: none;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.om__card {
+  pointer-events: auto;
+  position: relative;
+  width: min(100%, 27rem);
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  background: #fff;
+  color: var(--ink, #12242c);
+  border-radius: 14px;
+  padding: 1.4rem 1.5rem 1.15rem;
+  box-shadow: 0 24px 60px -28px rgba(8, 32, 43, .55), 0 2px 10px rgba(8, 32, 43, .12);
+  animation: om-in .26s cubic-bezier(.22, 1, .36, 1);
+}
+@keyframes om-in { from { opacity: 0; transform: translateY(10px) scale(.99); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .om__card { animation: none; } }
+
+/* Sites style bare elements; the component resets what it depends on so the
+   same card renders identically everywhere. */
+.om h2, .om p, .om ul, .om li, .om a, .om button, .om small, .om strong, .om span,
+.obar h2, .obar p, .obar ul, .obar li, .obar a, .obar button, .obar small, .obar strong, .obar span {
+  text-wrap: wrap;
+  -webkit-text-size-adjust: 100%;
+}
+
+.om__kicker {
+  margin: 0 1.75rem .3rem 0;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--sea-700, #1f5668);
+}
+.om__title {
+  margin: 0 1.75rem .5rem 0;
+  font-family: var(--font-display, Fraunces, Georgia, serif);
+  font-size: 1.5rem;
+  line-height: 1.15;
+  letter-spacing: -.015em;
+  font-weight: 600;
+  color: var(--ink, #12242c);
+}
+
+.om__close {
+  position: absolute;
+  top: .5rem; right: .5rem;
+  width: 2.75rem; height: 2.75rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 0; border-radius: 10px;
+  background: transparent;
+  color: var(--ink-mute, #54707c);
+  cursor: pointer;
+}
+.om__close:hover { background: var(--sand-100, #f2f5f7); color: var(--ink, #12242c); }
+.om__close:focus-visible { outline: 3px solid var(--sea-700, #1f5668); outline-offset: 2px; }
+
+/* Price comparison: two labelled rows, read once, in this order. */
+.om__prices {
+  border: 1px solid var(--sand-200, #e2e8ec);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 0 .75rem;
+}
+.om__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  padding: .55rem .8rem;
+  flex-wrap: wrap;
+}
+.om__row + .om__row { border-top: 1px solid var(--sand-200, #e2e8ec); }
+.om__row span:first-child {
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-mute, #54707c);
+}
+.om__row--was span:last-child {
+  color: #8b959b;
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: #c0392b;
+}
+.om__row--now { background: #eef5f7; }
+.om__row--now span:first-child { color: var(--sea-700, #1f5668); }
+.om__row--now span:last-child { font-size: 1.06rem; font-weight: 700; color: var(--sea-900, #0e2f3d); }
+.om__row--now small { display: block; font-size: .72rem; font-weight: 600; color: var(--ink-mute, #54707c); }
+
+/* The monthly restatement duplicates the yearly figure on a phone, where it
+   costs a line of the first screen. */
+.om__equiv { margin: 0 0 .2rem; font-size: .78rem; color: var(--ink-mute, #54707c); }
+@media (max-width: 640px) { .om__equiv { display: none; } }
+
+/* "Saber més" replaces the visible feature list: fewer words on the first
+   screen, one tap for the detail. */
+.om__more {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  margin: 0 0 .1rem;
+  padding: .35rem 0;
+  border: 0;
+  background: none;
+  color: var(--sea-700, #1f5668);
+  font-family: inherit;
+  font-size: .86rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.om__more:hover { color: var(--sea-900, #0e2f3d); }
+.om__more:focus-visible { outline: 2px solid var(--sea-700, #1f5668); outline-offset: 2px; }
+.om__more svg { transition: transform .2s ease; }
+.om__more[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+.om__features {
+  margin: .35rem 0 .5rem;
+  padding: 0;
+  list-style: none;
+  display: none;
+  font-size: .87rem;
+  line-height: 1.45;
+  color: var(--ink-soft, #3c525c);
+}
+.om__features.is-open { display: grid; gap: .3rem; }
+.om__features li { position: relative; padding-left: 1.35rem; }
+.om__features li::before {
+  content: "";
+  position: absolute; left: 0; top: .45em;
+  width: .5rem; height: .28rem;
+  border-left: 2px solid var(--sea-500, #3d8296);
+  border-bottom: 2px solid var(--sea-500, #3d8296);
+  transform: rotate(-45deg);
+}
+
+.om__when {
+  display: flex;
+  align-items: flex-start;
+  gap: .45rem;
+  margin: .75rem 0 0;
+  padding: .55rem .7rem;
+  border-radius: 8px;
+  background: var(--sand-100, #f2f5f7);
+  font-size: .84rem;
+  line-height: 1.4;
+  color: var(--ink-soft, #3c525c);
+}
+.om__when svg { flex: none; margin-top: .15rem; color: var(--ink-mute, #54707c); }
+.om__when strong { color: var(--ink, #12242c); }
+.om__days { display: block; margin-top: .1rem; font-weight: 700; color: #9d3a28; }
+
+.om__actions { display: grid; gap: .5rem; margin: .9rem 0 0; }
+
+.om .om__cta,
+.om .om__cta:link,
+.om .om__cta:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  min-height: 3rem;
+  padding: .75rem 1.1rem;
+  border-radius: 10px;
+  border: 1px solid var(--sea-900, #0e2f3d);
+  background: var(--sea-900, #0e2f3d);
+  color: #fff;
+  font-size: .95rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.om .om__cta:hover, .om .om__cta:focus { background: var(--sea-800, #16404f); border-color: var(--sea-800, #16404f); color: #fff; }
+.om .om__cta:active { color: #fff; }
+.om .om__cta:focus-visible { outline: 3px solid #08202b; outline-offset: 3px; }
+.om .om__cta svg { flex: none; }
+
+.om .om__secondary,
+.om .om__secondary:link,
+.om .om__secondary:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.7rem;
+  padding: .6rem 1.1rem;
+  border-radius: 10px;
+  border: 1px solid var(--sand-300, #c9d4da);
+  background: #fff;
+  color: var(--ink, #12242c);
+  font-size: .86rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.om .om__secondary:hover, .om .om__secondary:focus { background: var(--sand-100, #f2f5f7); color: var(--ink, #12242c); }
+.om .om__secondary:active { color: var(--ink, #12242c); }
+
+/* Footer: the Conditions link alone, in the page's own language. No sentence
+   around it — the link is the whole footer by design. */
+.om__foot {
+  margin: .7rem 0 0;
+  font-size: .74rem;
+  line-height: 1.45;
+  color: var(--ink-mute, #54707c);
+  text-align: center;
+}
+.om .om__terms,
+.om .om__terms:link,
+.om .om__terms:visited {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: currentColor;
+}
+.om .om__terms:hover, .om .om__terms:focus { color: var(--sea-700, #1f5668); }
+
+/* ------------------------------------------------------------------ sticky bar
+   Shown after the card is closed: price, deadline, exit, CTA, expander. */
+.obar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 80;                 /* above header(50) and drawer(60), below cookie(90) */
+  /* A lighter teal than the hero it sits on, with a gold rule underneath: the
+     old near-black band read as part of the page instead of as a surface. */
+  background: var(--sea-700, #1f5668);
+  color: #f3f8fa;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  transform: translateY(-100%);
+  transition: transform .3s cubic-bezier(.22, 1, .36, 1);
+  box-shadow: 0 10px 28px -18px rgba(8, 32, 43, .6);
+  border-bottom: 2px solid var(--gold-500, #c9944a);
+}
+.obar.is-shown { transform: none; }
+
+.obar__bar {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: .5rem clamp(1rem, 4vw, 2.5rem);
+  min-height: 3.4rem;
+}
+.obar__text { flex: 1 1 auto; min-width: 0; }
+.obar__line {
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.4;
+  color: #f3f8fa;
+}
+.obar__line strong { color: #fff; font-weight: 700; }
+.obar__lead { color: #fff; font-weight: 600; }
+.obar__when { display: block; margin-top: .1rem; font-size: .8rem; color: #dceef4; }
+.obar__when b { color: #fff; font-weight: 700; }
+.obar__days { color: #ffd6c6; font-weight: 700; }
+
+.obar__actions { display: flex; align-items: center; gap: .45rem; flex: none; }
+
+.obar .obar__cta,
+.obar .obar__cta:link,
+.obar .obar__cta:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .55rem .95rem;
+  border-radius: 8px;
+  border: 1px solid var(--gold-500, #c9944a);
+  background: var(--gold-500, #c9944a);
+  color: #1b1204;
+  font-size: .88rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.obar .obar__cta:hover, .obar .obar__cta:focus { background: #d9a65d; border-color: #d9a65d; color: #1b1204; }
+.obar .obar__cta:active { color: #1b1204; }
+.obar .obar__cta:focus-visible { outline: 3px solid #1b1204; outline-offset: 2px; }
+
+.obar .obar__more {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  padding: .5rem .7rem;
+  border: 1px solid rgba(243, 248, 250, .3);
+  border-radius: 8px;
+  background: transparent;
+  color: #f3f8fa;
+  font-family: inherit;
+  font-size: .82rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.obar .obar__more:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.obar .obar__more:focus-visible { outline: 2px solid #f3f8fa; outline-offset: 2px; }
+.obar .obar__more svg { transition: transform .2s ease; }
+.obar .obar__more[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+.obar .obar__close {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.3rem; height: 2.3rem;
+  flex: none;
+  border: 0; border-radius: 8px;
+  background: transparent;
+  color: #cfe3e9;
+  cursor: pointer;
+}
+.obar .obar__close:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.obar .obar__close:focus-visible { outline: 2px solid #f3f8fa; outline-offset: 2px; }
+
+/* Expanded: the price comparison and the features, on paper under the bar.
+   No provenance paragraph and no commitment sentence — the footer is the
+   Conditions link and nothing else. */
+.obar__panel {
+  display: none;
+  background: #fff;
+  color: var(--ink, #12242c);
+  border-top: 1px solid rgba(255, 255, 255, .14);
+  padding: 1.1rem clamp(1rem, 4vw, 2.5rem) 1.2rem;
+}
+.obar.is-open .obar__panel { display: block; }
+.obar__inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem 2rem;
+  align-items: start;
+}
+.obar__prices { border: 1px solid var(--sand-200, #e2e8ec); border-radius: 10px; overflow: hidden; font-size: .86rem; }
+.obar__row { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; padding: .5rem .75rem; flex-wrap: wrap; }
+.obar__row + .obar__row { border-top: 1px solid var(--sand-200, #e2e8ec); }
+.obar__row span:first-child { font-size: .68rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-mute, #54707c); }
+.obar__row--was span:last-child { color: #8b959b; text-decoration: line-through; text-decoration-thickness: 1.5px; text-decoration-color: #c0392b; }
+.obar__row--now { background: #eef5f7; }
+.obar__row--now span:first-child { color: var(--sea-700, #1f5668); }
+.obar__row--now span:last-child { font-size: 1rem; font-weight: 700; color: var(--sea-900, #0e2f3d); }
+.obar__features { margin: 0; padding: 0; list-style: none; display: grid; gap: .3rem; font-size: .88rem; color: var(--ink-soft, #3c525c); }
+.obar__features li { position: relative; padding-left: 1.35rem; line-height: 1.45; }
+.obar__features li::before { content: ""; position: absolute; left: 0; top: .45em; width: .5rem; height: .28rem; border-left: 2px solid var(--sea-500, #3d8296); border-bottom: 2px solid var(--sea-500, #3d8296); transform: rotate(-45deg); }
+.obar__foot { grid-column: 1 / -1; margin: .2rem 0 0; padding-top: .8rem; border-top: 1px dashed var(--sand-300, #c9d4da); font-size: .82rem; line-height: 1.5; color: var(--ink-mute, #54707c); text-align: center; }
+.obar .obar__terms,
+.obar .obar__terms:link,
+.obar .obar__terms:visited { color: var(--sea-700, #1f5668); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: currentColor; }
+.obar .obar__terms:hover, .obar .obar__terms:focus { color: var(--sea-900, #0e2f3d); }
+
+body.obar-on { padding-top: var(--offer-bar-h); }
+body.obar-on .header { top: var(--offer-bar-h); }
+/* The bar is fixed: lift open menus above it instead of letting them open behind. */
+body.obar-on .langs__menu { z-index: 85; }
+
+@media (max-width: 900px) {
+  .obar__inner { grid-template-columns: 1fr; }
+  .obar__row { flex-direction: column; align-items: flex-start; gap: .15rem; }
+}
+@media (max-width: 720px) {
+  .om__card { padding: 1.25rem 1.15rem 1rem; }
+  .om__title { font-size: 1.32rem; }
+  .obar__bar { flex-wrap: wrap; gap: .45rem .7rem; padding: .55rem 1rem; }
+  .obar__text { flex: 1 1 100%; }
+  .obar__line { font-size: .86rem; }
+  .obar__actions { flex: 1 1 100%; justify-content: space-between; }
+  .obar .obar__cta { flex: 1 1 auto; justify-content: center; }
+  /* Expanded on a phone must not push the site a full screen down: the panel
+     scrolls inside itself so the strip stays a strip. */
+  .obar__panel { max-height: 46vh; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+}
+@media (prefers-reduced-motion: reduce) { .obar { transition: none; } }

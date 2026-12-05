@@ -1,0 +1,211 @@
+{
+  "lang": "ca",
+  "locale": "ca_ES",
+  "ogLocale": "ca_ES",
+  "pathPrefix": "./",
+  "countryName": "Espanya",
+  "brand_sub": "Concessionari · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "El taller",
+    "s2": "Què fem",
+    "s3": "Com treballem",
+    "s4": "Garanties",
+    "s5": "Opinions",
+    "contact": "Contacte",
+    "skip": "Ves al contingut principal",
+    "label": "Navegació principal"
+  },
+  "hero": {
+    "eyebrow": "Ronda d'Europa, 21-23 · Vilanova i la Geltrú",
+    "title": "TALLERS GARCIA VILANOVA, concessionari a Vilanova",
+    "subtitle": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Trucar al taller",
+    "ctaSecondary": "Com arribar-hi",
+    "fact1": "Concessionari a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "Veure la fitxa a Google",
+    "photoAlt": "Interior de concessionari TALLERS GARCIA VILANOVA",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La botiga",
+    "title": "Concessionari de barri, amb tracte directe",
+    "lead": "TALLERS GARCIA VILANOVA és concessionari a Ronda d'Europa, 21-23, a Vilanova i la Geltrú.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. TALLERS GARCIA VILANOVA treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Ronda d'Europa",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ",
+    "illustrationAlt": "Il·lustració d'una furgoneta de repartiment amb caixes"
+  },
+  "features": {
+    "eyebrow": "Què fem",
+    "title": "Què s'hi fa",
+    "lead": "Aquests són els serveis habituals. Si el que necessites no hi és, pregunta-ho.",
+    "items": {
+      "p1": {
+        "title": "Atenció al client",
+        "text": "Tracte directe amb qui fa la feina, sense intermediaris."
+      },
+      "p2": {
+        "title": "Servei a Vilanova",
+        "text": "Treball a la ciutat i a la comarca del Garraf."
+      },
+      "p3": {
+        "title": "Pressupost clar",
+        "text": "Es diu què es farà i quant costarà abans de començar."
+      },
+      "p4": {
+        "title": "Feina acabada",
+        "text": "Es repassa el resultat amb el client abans de donar-ho per tancat."
+      },
+      "p5": {
+        "title": "Disponibilitat",
+        "text": "Es pot trucar per consultar disponibilitat o resoldre un dubte."
+      },
+      "p6": {
+        "title": "Seguiment",
+        "text": "Si cal tornar-hi, es fa sense complicacions."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Com treballem",
+    "title": "Quatre passos, cap sorpresa",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "items": {
+      "s1": {
+        "title": "Expliques què passa",
+        "text": "Es diu què falla i des de quan."
+      },
+      "s2": {
+        "title": "Es mira",
+        "text": "Es revisa i es diu què necessita, amb el cost."
+      },
+      "s3": {
+        "title": "Es fa la feina",
+        "text": "Amb l'aprovació prèvia i el temps acordat."
+      },
+      "s4": {
+        "title": "Es comprova",
+        "text": "Es prova abans de donar-ho per acabat."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Per què triar-nos",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "Si tens un dubte, truca abans de venir: es pot resoldre per telèfon en menys temps.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Opinions",
+    "title": "El que diuen els clients",
+    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+    "starsLabel": "{n} de 5 estrelles",
+    "reviewsWord": "opinions",
+    "onGoogle": "a Google",
+    "readAll": "Llegir totes les opinions",
+    "items": {
+      "r1": {
+        "text": "Great place to have my Peugeot repaired or oil changed. Very knowledgeable and fast.",
+        "author": "G G",
+        "meta": "2 years ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "Bad news with issue with my 807. Despite the complex period of August with team reduced due to holidays, perfect service.",
+        "author": "PORTIER Gilles",
+        "meta": "5 years ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Brilliant service, All climate, blower and heating/demist packed up whilst on holiday, called in un-announced and had it looked at, repaired fully in…",
+        "author": "Allen Kent",
+        "meta": "8 years ago",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacte",
+    "title": "Trucar o demanar visita",
+    "lead": "Per a una avaria, el telèfon és el més ràpid. Per a una feina planificada, es pot demanar hora.",
+    "addressLabel": "Adreça",
+    "phoneNote": "Trucada directa al taller.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Fitxa a Google",
+    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+    "mapLoad": "Carregar el mapa",
+    "mapTitle": "Mapa amb la ubicació del taller",
+    "ctaCall": "Trucar a la botiga",
+    "ctaDirections": "Indicacions",
+    "whatsappCta": "Escriure per WhatsApp"
+  },
+  "footer": {
+    "tagline": "Concessionari a Ronda d'Europa, 21-23, Vilanova i la Geltrú.",
+    "navTitle": "Seccions",
+    "contactTitle": "Contacte",
+    "legalTitle": "Informació",
+    "siteLink": "Fitxa a Google",
+    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+  },
+  "meta": {
+    "title": "TALLERS GARCIA VILANOVA · TALLERS GARCIA VILANOVA, concessionari a Vilanova · Vilanova i la Geltrú",
+    "description": "Concessionari a Ronda d'Europa, 21-23, Vilanova i la Geltrú. TALLERS GARCIA VILANOVA, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "TALLERS GARCIA VILANOVA, concessionari a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Concessionari · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Galetes",
+    "accept": "Acceptar",
+    "reject": "Només essencials",
+    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+  },
+  "a11y": {
+    "langSwitch": "Canvi d'idioma",
+    "menuToggle": "Obre el menú"
+  },
+  "offer": {
+    "kicker": "L'hem feta per al teu negoci",
+    "title": "Només has de decidir si la vols.",
+    "lead": "",
+    "priceWasLabel": "Fer-la des de zero",
+    "priceWas": "800 – 1.800 € + manteniment",
+    "priceNowLabel": "Amb nosaltres",
+    "priceNow": "120 €",
+    "priceNowNote": "l'any + IVA",
+    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "features": [
+      "Tres idiomes: català, castellà i anglès",
+      "Preparada per a Google i per als assistents d'IA",
+      "Les teves opinions reals de Google, ja incloses",
+      "Feta per al mòbil, la tauleta i l'ordinador"
+    ],
+    "until": "En línia fins al",
+    "days": "Queden {n} dies",
+    "cta": "Me la quedo",
+    "ctaPhone": "Truca i queda-te-la",
+    "ctaMail": "Escriu-nos i queda-te-la",
+    "contact": "Parla amb algú de l'equip",
+    "call": "Truca'ns",
+    "close": "Tanca",
+    "pill": "Què passa amb aquesta web?",
+    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
+    "termsLabel": "Condicions",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}

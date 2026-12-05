@@ -1,0 +1,49 @@
+{
+  "version": "3.9.0",
+  "files": {
+    "assets/css/components.css": {
+      "sha256": "7b0a54313249ff81e6ca38c9ba722174226622a83d6c5bee25eee9c30de09d93",
+      "bytes": 7994
+    },
+    "assets/js/components.js": {
+      "sha256": "991ccf6cfad05ffd0e1a04ff305b8c3a7e3f41e64e9a633f3882594ececb76f6",
+      "bytes": 6080
+    },
+    "assets/css/site-credit.css": {
+      "sha256": "b76b2073488c16f09417fd88244c9003a02885d386a8f322045dc3a9be3efd55",
+      "bytes": 1818
+    },
+    "scripts/verify-shared.mjs": {
+      "sha256": "fc3d4e6f5acd4d11213ec28cc9134c9224e1595992ab423f261c39764408b6ad",
+      "bytes": 8386
+    },
+    "scripts/flags.json": {
+      "sha256": "b640e3beaa10617a043e4c08483f5254c2696255ad3d29924a79401d78631382",
+      "bytes": 1063
+    },
+    "assets/css/header-tools.css": {
+      "sha256": "24202b5ebfcc53275ec46932a7c00712beac2d7b39face2a9ed1edce3d2f4017",
+      "bytes": 5190
+    },
+    "assets/js/header-tools.js": {
+      "sha256": "4b6e7f8c1be5a406053537598a8258ca92612eaea80db781b0ce9a9bbe8c3497",
+      "bytes": 6096
+    },
+    "assets/css/offer-panel.css": {
+      "sha256": "316a0ce32c1d1af01f66aa61762ffe8dae9028d31ab6431a4059a1f5365a974c",
+      "bytes": 14957
+    },
+    "assets/js/offer-panel.js": {
+      "sha256": "a043c10159f21471414152250af138e88c3dbee47db26e5fbb2eb0351bf51236",
+      "bytes": 17947
+    },
+    "src/language-router.html": {
+      "sha256": "061cb6d771479919bed3d0c40f15cb5c0c295d0a0f5d0f3d69ccb907297dcee0",
+      "bytes": 4590
+    },
+    "scripts/verify-router.mjs": {
+      "sha256": "0928bae9897e8bd15b481bdfbd305282c1d079da438cf81ce03ede1e6155805b",
+      "bytes": 7618
+    }
+  }
+}

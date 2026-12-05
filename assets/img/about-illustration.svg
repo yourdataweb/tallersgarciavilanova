@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Il·lustració d'una furgoneta de repartiment amb caixes">
+  <title>Il·lustració d'una furgoneta de repartiment amb caixes</title>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fafcfc"/>
+      <stop offset="1" stop-color="#f8fafb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a5b1b8"/>
+      <stop offset="1" stop-color="#828b91"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e1e6e9"/>
+      <stop offset="1" stop-color="#c5cdd3"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ad8331"/>
+      <stop offset="1" stop-color="#765a22"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0.5" y1="0" x2="0.72" y2="1">
+      <stop offset="0" stop-color="#fffdf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fffdf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+
+  <!-- floor -->
+  <rect y="452" width="800" height="148" fill="url(#floor)"/>
+  <path d="M0 452h800" stroke="#2e3439" stroke-width="2"/>
+
+  <!-- window with daylight -->
+  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#899399" stroke-width="9"/>
+  <path d="M202 86v238M66 205h272" stroke="#899399" stroke-width="7"/>
+  <path d="M66 324 338 86v238Z" fill="url(#beam)"/>
+
+  <!-- picture on the wall -->
+  <rect x="566" y="104" width="150" height="106" rx="6" fill="#e9ebec" stroke="#899399" stroke-width="6"/>
+  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#ead1a1"/>
+  <circle cx="676" cy="132" r="10" fill="#d3a03c"/>
+
+  <!-- van -->
+  <g>
+    <path d="M356 300h136l54 44v76H356Z" fill="#1e2732" stroke="#2e3439" stroke-width="5"/>
+    <path d="M492 300l54 44h-54Z" fill="#c5cdd3" stroke="#2e3439" stroke-width="5"/>
+    <rect x="376" y="322" width="92" height="46" rx="6" fill="#c5cdd3" stroke="#2e3439" stroke-width="4"/>
+    <circle cx="404" cy="422" r="28" fill="#12181e"/><circle cx="404" cy="422" r="11" fill="#f8fafb"/>
+    <circle cx="512" cy="422" r="28" fill="#12181e"/><circle cx="512" cy="422" r="11" fill="#f8fafb"/>
+  </g>
+  <!-- crates -->
+  <g stroke="#2e3439" stroke-width="3">
+    <rect x="592" y="386" width="76" height="60" rx="4" fill="#e2c07e"/>
+    <path d="M592 416h76M630 386v60"/>
+    <rect x="676" y="360" width="70" height="86" rx="4" fill="#f8fafb"/>
+    <path d="M676 400h70"/>
+  </g>
+</svg>
