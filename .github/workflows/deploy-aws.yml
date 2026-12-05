@@ -18,7 +18,7 @@ concurrency:
 env:
   AWS_REGION: eu-south-2 # bucket dr-static-websites lives in Spain
   S3_BUCKET: dr-static-websites
-  S3_PREFIX: vilanovailageltru.info/<code-name> # replaced per site by build-one.py
+  S3_PREFIX: vilanovailageltru.info/tallersgarciavilanova # replaced per site by build-one.py
 
 jobs:
   deploy:
@@ -114,7 +114,7 @@ jobs:
           css=$(grep -oE 'assets/css/[a-z0-9._-]+\.css' index.html | head -1)
           js=$(grep -oE 'assets/js/[a-z0-9._-]+\.js' index.html | head -1)
           for key in $keys ${css:-assets/css/styles.css} ${js:-assets/js/app.js} \
-                     assets/photos/postcard-ca.png assets/photos/postcard-es.png; do
+                     assets/photos/postcard-ca.png; do
             size=$(aws s3api head-object --bucket "$S3_BUCKET" --key "$S3_PREFIX/$key" \
                      --query 'ContentLength' --output text 2>/dev/null || echo MISSING)
             if [ "$size" = "MISSING" ]; then
@@ -143,7 +143,7 @@ jobs:
       - name: Record the site in the websites table
         env:
           TABLE: websites
-          SITE_CODE: <code-name>
+          SITE_CODE: tallersgarciavilanova
           SITE_DOMAIN: vilanovailageltru.info
         run: |
           set -euo pipefail
